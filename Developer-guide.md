@@ -1,0 +1,3 @@
+To build it use **grunt**.
+
+More informations coming soon...
