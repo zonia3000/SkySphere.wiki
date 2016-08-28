@@ -1,3 +1,6 @@
-To build it use **grunt**.
+To build it use:
+
+   npm install
+   grunt
 
 More informations coming soon...
