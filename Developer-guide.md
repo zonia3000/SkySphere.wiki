@@ -1,6 +1,6 @@
 To build it use:
 
-   npm install
-   grunt
+    npm install
+    grunt
 
 More informations coming soon...
